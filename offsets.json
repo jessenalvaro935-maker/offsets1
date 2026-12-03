@@ -1,0 +1,27 @@
+{
+  "version": "7.0.0",
+  "updated": "2025-01-01",
+  "module_base": 0,
+  "freefire": {
+    "Il2Cpp": "libil2cpp.so",
+    "unity": "libunity.so"
+  },
+  "offsets": {
+    "LocalPlayer": "0x00A3F2B4",
+    "PlayerList": "0x00A4C1D8",
+    "PlayerCount": "0x00A4C1E0",
+    "Matrix": "0x00B20100",
+    "Camera": "0x00A2F880",
+    "EnemyHP": "0x0000A0C4",
+    "EnemyTeam": "0x0000A0C8",
+    "EnemyPos": "0x00000090",
+    "EnemyHead": "0x0000009C",
+    "EnemyBone": "0x00000070",
+    "EnemyName": "0x00000060",
+    "NoRecoil": "0x0010A4D0",
+    "FastFire": "0x0010A4D8",
+    "SpeedWalk": "0x0010A4E0",
+    "MagicBullet": "0x0010A4E8",
+    "FOV": "0x0010A4F0"
+  }
+}
